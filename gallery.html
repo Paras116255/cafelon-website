@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gallery — Cafelon</title>
+  <meta name="description" content="A look at the Cafelon café and salon in Kharadi, Pune." />
+  <meta property="og:title" content="Gallery — Cafelon" />
+  <meta property="og:description" content="A look at the Cafelon café and salon in Kharadi, Pune." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="logo.png" />
+  <meta name="theme-color" content="#0b1c14" />
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
+  <link rel="apple-touch-icon" href="icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://images.unsplash.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script defer src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script defer src="script.js"></script>
+
+</head>
+<body data-theme="oat">
+  <div class="curtain" aria-hidden="true"><img class="curtain__logo" src="logo.png" alt="" /></div>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="nav" id="nav">
+    <a href="index.html" class="nav__logo"><img src="logo-sm.png" alt="Cafelon — Cafe &amp; Salon" width="500" height="169" /></a>
+    <nav class="nav__links" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="menu.html">Café Menu</a>
+      <a href="salon.html">Salon</a>
+      <a href="about.html">About</a>
+      <a href="gallery.html" aria-current="page">Gallery</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="nav__right">
+      <a href="contact.html#book" class="btn btn--crema nav__cta">Book</a>
+      <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="menuOverlay">Menu</button>
+    </div>
+  </header>
+
+  <div class="menu-overlay" id="menuOverlay" aria-hidden="true">
+    <ol>
+      <li><a href="index.html"><small>01</small>Home</a></li>
+      <li><a href="menu.html"><small>02</small>Café Menu</a></li>
+      <li><a href="salon.html"><small>03</small>Salon</a></li>
+      <li><a href="about.html"><small>04</small>About</a></li>
+      <li><a href="gallery.html" aria-current="page"><small>05</small>Gallery</a></li>
+      <li><a href="contact.html"><small>06</small>Contact</a></li>
+    </ol>
+    <div class="menu-overlay__foot">
+      <a href="https://wa.me/919665144661?text=Hi%20Cafelon%20Caf%C3%A9%21%20I%27d%20like%20to%20know%20more." target="_blank" rel="noopener" class="btn btn--wa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8a9.2 9.2 0 0 0-7.9 13.9L3 21l4.4-1.1A9.2 9.2 0 1 0 12 2.8Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8.6 7.6c.3-.3.8-.3 1 .1l.9 1.9c.1.3 0 .6-.2.8l-.6.6a6.6 6.6 0 0 0 3.3 3.3l.6-.6c.2-.2.5-.3.8-.2l1.9.9c.4.2.4.7.1 1-.9 1-2.2 1.2-3.4.7a10 10 0 0 1-5.1-5.1c-.5-1.2-.3-2.5.7-3.4Z" fill="currentColor"/></svg> Café</a>
+      <a href="https://wa.me/91966534461?text=Hi%20Cafelon%20Salon%21%20I%27d%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener" class="btn btn--wa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8a9.2 9.2 0 0 0-7.9 13.9L3 21l4.4-1.1A9.2 9.2 0 1 0 12 2.8Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8.6 7.6c.3-.3.8-.3 1 .1l.9 1.9c.1.3 0 .6-.2.8l-.6.6a6.6 6.6 0 0 0 3.3 3.3l.6-.6c.2-.2.5-.3.8-.2l1.9.9c.4.2.4.7.1 1-.9 1-2.2 1.2-3.4.7a10 10 0 0 1-5.1-5.1c-.5-1.2-.3-2.5.7-3.4Z" fill="currentColor"/></svg> Salon</a>
+      <a href="contact.html#book" class="btn btn--crema">Book</a>
+    </div>
+  </div>
+
+  <main id="main">
+  <section class="phero phero--short">
+    <div class="phero__media"><img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=2000&q=80" alt="" /></div>
+    <div class="wrap phero__content">
+      <p class="mono">(Gallery)</p>
+      <h1 data-split>A peek <em>inside</em></h1>
+      <div class="phero__row">
+        <p class="lead">Coffee, fresh cuts and good light. Keep scrolling: the room spins.</p>
+        
+      </div>
+    </div>
+  </section>
+
+  <section class="ring-sec">
+    <div class="wrap ring-sec__label">
+      <h2>Spin <em>the room</em></h2>
+      <p class="mono">Scroll to rotate ↻</p>
+    </div>
+    <div class="ring-stage">
+      <div class="ring" id="ring">
+        <figure class="ring__item" style="--i:0" data-caption="Latte art"><img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=540&q=80&h=720" alt="Latte art" loading="lazy" /></figure>
+        <figure class="ring__item" style="--i:1" data-caption="Salon chairs"><img src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&w=540&q=80&h=720" alt="Salon chairs" loading="lazy" /></figure>
+        <figure class="ring__item" style="--i:2" data-caption="Iced latte"><img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=540&q=80&h=720" alt="Iced latte" loading="lazy" /></figure>
+        <figure class="ring__item" style="--i:3" data-caption="Blow-dry"><img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=540&q=80&h=720" alt="Blow-dry" loading="lazy" /></figure>
+        <figure class="ring__item" style="--i:4" data-caption="Pour over"><img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=540&q=80&h=720" alt="Pour over" loading="lazy" /></figure>
+        <figure class="ring__item" style="--i:5" data-caption="Hair care"><img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=540&q=80&h=720" alt="Hair care" loading="lazy" /></figure>
+        <figure class="ring__item" style="--i:6" data-caption="Green corner"><img src="https://images.unsplash.com/photo-1600093463592-8e36ae95ef56?auto=format&fit=crop&w=540&q=80&h=720" alt="Green corner" loading="lazy" /></figure>
+        <figure class="ring__item" style="--i:7" data-caption="Facial"><img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=540&q=80&h=720" alt="Facial" loading="lazy" /></figure>
+        <figure class="ring__item" style="--i:8" data-caption="Coffee for two"><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=540&q=80&h=720" alt="Coffee for two" loading="lazy" /></figure>
+        <figure class="ring__item" style="--i:9" data-caption="Hair wash"><img src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?auto=format&fit=crop&w=540&q=80&h=720" alt="Hair wash" loading="lazy" /></figure>
+        <figure class="ring__item" style="--i:10" data-caption="The counter"><img src="https://images.unsplash.com/photo-1453614512568-c4024d13c247?auto=format&fit=crop&w=540&q=80&h=720" alt="The counter" loading="lazy" /></figure>
+        <figure class="ring__item" style="--i:11" data-caption="Styling stations"><img src="https://images.unsplash.com/photo-1600948836101-f9ffda59d250?auto=format&fit=crop&w=540&q=80&h=720" alt="Styling stations" loading="lazy" /></figure>
+      </div>
+    </div>
+    <p class="ring-sec__cap" id="ringCap" aria-live="polite">Latte art</p>
+  </section>
+
+  <section class="sec">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><p class="mono">(Every photo)</p><h2 data-split>Browse <em>the archive</em></h2></div>
+        <div class="filters" role="group" aria-label="Filter photos">
+          <button class="chip-btn is-active" data-filter="all">All</button>
+          <button class="chip-btn" data-filter="cafe">Café</button>
+          <button class="chip-btn" data-filter="salon">Salon</button>
+          <button class="chip-btn" data-filter="space">The space</button>
+        </div>
+      </div>
+      <div class="masonry" id="gallery">
+        <button class="g-item" data-cat="cafe" data-full="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=1600&q=80" data-caption="Latte art" data-cursor="View">
+          <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=700&q=80&h=1000" alt="Latte art" loading="lazy" />
+          <span class="g-item__cap">Latte art</span>
+        </button>
+        <button class="g-item" data-cat="salon" data-full="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&w=1600&q=80" data-caption="The salon floor" data-cursor="View">
+          <img src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&w=700&q=80&h=700" alt="The salon floor" loading="lazy" />
+          <span class="g-item__cap">The salon floor</span>
+        </button>
+        <button class="g-item" data-cat="space" data-full="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=1600&q=80" data-caption="Sunlit seating" data-cursor="View">
+          <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=700&q=80&h=900" alt="Sunlit seating" loading="lazy" />
+          <span class="g-item__cap">Sunlit seating</span>
+        </button>
+        <button class="g-item" data-cat="salon" data-full="https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=1600&q=80" data-caption="Blow-dry in progress" data-cursor="View">
+          <img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=700&q=80&h=1000" alt="Blow-dry in progress" loading="lazy" />
+          <span class="g-item__cap">Blow-dry in progress</span>
+        </button>
+        <button class="g-item" data-cat="cafe" data-full="https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=1600&q=80" data-caption="Iced latte" data-cursor="View">
+          <img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=700&q=80&h=700" alt="Iced latte" loading="lazy" />
+          <span class="g-item__cap">Iced latte</span>
+        </button>
+        <button class="g-item" data-cat="salon" data-full="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1600&q=80" data-caption="Healthy hair" data-cursor="View">
+          <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=700&q=80&h=900" alt="Healthy hair" loading="lazy" />
+          <span class="g-item__cap">Healthy hair</span>
+        </button>
+        <button class="g-item" data-cat="space" data-full="https://images.unsplash.com/photo-1600093463592-8e36ae95ef56?auto=format&fit=crop&w=1600&q=80" data-caption="A green corner" data-cursor="View">
+          <img src="https://images.unsplash.com/photo-1600093463592-8e36ae95ef56?auto=format&fit=crop&w=700&q=80&h=700" alt="A green corner" loading="lazy" />
+          <span class="g-item__cap">A green corner</span>
+        </button>
+        <button class="g-item" data-cat="cafe" data-full="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=1600&q=80" data-caption="Pour-over station" data-cursor="View">
+          <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=700&q=80&h=1000" alt="Pour-over station" loading="lazy" />
+          <span class="g-item__cap">Pour-over station</span>
+        </button>
+        <button class="g-item" data-cat="salon" data-full="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=1600&q=80" data-caption="Facial" data-cursor="View">
+          <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=700&q=80&h=700" alt="Facial" loading="lazy" />
+          <span class="g-item__cap">Facial</span>
+        </button>
+        <button class="g-item" data-cat="cafe" data-full="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1600&q=80" data-caption="Coffee for two" data-cursor="View">
+          <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=700&q=80&h=900" alt="Coffee for two" loading="lazy" />
+          <span class="g-item__cap">Coffee for two</span>
+        </button>
+        <button class="g-item" data-cat="salon" data-full="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?auto=format&fit=crop&w=1600&q=80" data-caption="Hair wash" data-cursor="View">
+          <img src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?auto=format&fit=crop&w=700&q=80&h=1000" alt="Hair wash" loading="lazy" />
+          <span class="g-item__cap">Hair wash</span>
+        </button>
+        <button class="g-item" data-cat="space" data-full="https://images.unsplash.com/photo-1600948836101-f9ffda59d250?auto=format&fit=crop&w=1600&q=80" data-caption="Styling stations" data-cursor="View">
+          <img src="https://images.unsplash.com/photo-1600948836101-f9ffda59d250?auto=format&fit=crop&w=700&q=80&h=700" alt="Styling stations" loading="lazy" />
+          <span class="g-item__cap">Styling stations</span>
+        </button>
+        <button class="g-item" data-cat="cafe" data-full="https://images.unsplash.com/photo-1497935586351-b67a49e012bf?auto=format&fit=crop&w=1600&q=80" data-caption="Espresso &amp; beans" data-cursor="View">
+          <img src="https://images.unsplash.com/photo-1497935586351-b67a49e012bf?auto=format&fit=crop&w=700&q=80&h=1000" alt="Espresso &amp; beans" loading="lazy" />
+          <span class="g-item__cap">Espresso &amp; beans</span>
+        </button>
+        <button class="g-item" data-cat="salon" data-full="https://images.unsplash.com/photo-1527799820374-dcf8d9d4a388?auto=format&fit=crop&w=1600&q=80" data-caption="Tools of the trade" data-cursor="View">
+          <img src="https://images.unsplash.com/photo-1527799820374-dcf8d9d4a388?auto=format&fit=crop&w=700&q=80&h=800" alt="Tools of the trade" loading="lazy" />
+          <span class="g-item__cap">Tools of the trade</span>
+        </button>
+        <button class="g-item" data-cat="space" data-full="https://images.unsplash.com/photo-1453614512568-c4024d13c247?auto=format&fit=crop&w=1600&q=80" data-caption="The counter" data-cursor="View">
+          <img src="https://images.unsplash.com/photo-1453614512568-c4024d13c247?auto=format&fit=crop&w=700&q=80&h=900" alt="The counter" loading="lazy" />
+          <span class="g-item__cap">The counter</span>
+        </button>
+        <button class="g-item" data-cat="salon" data-full="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1600&q=80" data-caption="Salon chairs" data-cursor="View">
+          <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=700&q=80&h=700" alt="Salon chairs" loading="lazy" />
+          <span class="g-item__cap">Salon chairs</span>
+        </button>
+        <button class="g-item" data-cat="cafe" data-full="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=1600&q=80" data-caption="Freshly ground" data-cursor="View">
+          <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=700&q=80&h=800" alt="Freshly ground" loading="lazy" />
+          <span class="g-item__cap">Freshly ground</span>
+        </button>
+        <button class="g-item" data-cat="space" data-full="https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&w=1600&q=80" data-caption="Window seat" data-cursor="View">
+          <img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&w=700&q=80&h=900" alt="Window seat" loading="lazy" />
+          <span class="g-item__cap">Window seat</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Photo viewer">
+    <button class="lb-btn lb-btn--close" data-lb="close" aria-label="Close">×</button>
+    <button class="lb-btn lb-btn--prev" data-lb="prev" aria-label="Previous photo">‹</button>
+    <figure><img id="lbImg" alt="" /><figcaption id="lbCap"></figcaption></figure>
+    <button class="lb-btn lb-btn--next" data-lb="next" aria-label="Next photo">›</button>
+  </dialog>
+
+  <section class="sec" data-theme="oat">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><p class="mono">(Instagram)</p><h2 data-split>More on <em>Instagram</em></h2></div>
+        <p><a href="https://www.instagram.com/thecafelon/" target="_blank" rel="noopener" class="btn btn--ink"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor"/></svg> Follow @thecafelon</a></p>
+      </div>
+      <!-- These tiles link to the Instagram profile. For a live, auto-updating feed, replace
+           this grid with an embed from a widget service (e.g. Behold, SnapWidget, Elfsight). -->
+      <div class="insta__grid" data-depth="children">
+        <a class="insta__tile" href="https://www.instagram.com/thecafelon/" target="_blank" rel="noopener" data-tilt="8" data-cursor="Open">
+          <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=500&q=80&h=500" alt="Latte art" loading="lazy" />
+          <span><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor"/></svg>Latte art</span>
+        </a>
+        <a class="insta__tile" href="https://www.instagram.com/thecafelon/" target="_blank" rel="noopener" data-tilt="8" data-cursor="Open">
+          <img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=500&q=80&h=500" alt="Fresh blow-dry" loading="lazy" />
+          <span><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor"/></svg>Fresh blow-dry</span>
+        </a>
+        <a class="insta__tile" href="https://www.instagram.com/thecafelon/" target="_blank" rel="noopener" data-tilt="8" data-cursor="Open">
+          <img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=500&q=80&h=500" alt="Iced lattes" loading="lazy" />
+          <span><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor"/></svg>Iced lattes</span>
+        </a>
+        <a class="insta__tile" href="https://www.instagram.com/thecafelon/" target="_blank" rel="noopener" data-tilt="8" data-cursor="Open">
+          <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=500&q=80&h=500" alt="Facial time" loading="lazy" />
+          <span><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor"/></svg>Facial time</span>
+        </a>
+        <a class="insta__tile" href="https://www.instagram.com/thecafelon/" target="_blank" rel="noopener" data-tilt="8" data-cursor="Open">
+          <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=500&q=80&h=500" alt="Pour over" loading="lazy" />
+          <span><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor"/></svg>Pour over</span>
+        </a>
+        <a class="insta__tile" href="https://www.instagram.com/thecafelon/" target="_blank" rel="noopener" data-tilt="8" data-cursor="Open">
+          <img src="https://images.unsplash.com/photo-1633681926022-84c23e8cb2d6?auto=format&fit=crop&w=500&q=80&h=500" alt="The salon" loading="lazy" />
+          <span><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor"/></svg>The salon</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer__top">
+        <div class="footer__news">
+          <h3>New drinks &amp; salon updates, <em>first on Instagram</em></h3>
+          <a href="https://www.instagram.com/thecafelon/" target="_blank" rel="noopener" class="btn btn--crema"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor"/></svg> @thecafelon</a>
+        </div>
+        <div>
+          <h4>(Explore)</h4>
+          <ul class="footer__links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Café Menu</a></li>
+            <li><a href="salon.html">Salon</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>(Hours)</h4>
+          <ul class="hours">
+            <li><span>Mon – Fri</span><span>8:00 – 22:00</span></li>
+            <li><span>Saturday</span><span>8:00 – 22:00</span></li>
+            <li><span>Sunday</span><span>8:00 – 22:00</span></li>
+          </ul>
+          <p class="open-status js-open-status"></p>
+        </div>
+        <div>
+          <h4>(Visit &amp; call)</h4>
+          <ul class="footer__contact">
+            <li>Shop Nos. A6 &amp; A7, SSR Tower<br />South Main Road, Kharadi<br />Next to EON School, Pune 411014</li>
+            <li>Café · <a href="tel:+919665144661">+91 96651 44661</a></li>
+            <li>Salon · <a href="tel:+91966534461">+91 96653 4461</a></li>
+          </ul>
+          <div class="socials">
+            <a href="https://www.instagram.com/thecafelon/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor"/></svg></a>
+            <a href="https://wa.me/919665144661?text=Hi%20Cafelon%20Caf%C3%A9%21%20I%27d%20like%20to%20know%20more." target="_blank" rel="noopener" aria-label="WhatsApp the café"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8a9.2 9.2 0 0 0-7.9 13.9L3 21l4.4-1.1A9.2 9.2 0 1 0 12 2.8Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8.6 7.6c.3-.3.8-.3 1 .1l.9 1.9c.1.3 0 .6-.2.8l-.6.6a6.6 6.6 0 0 0 3.3 3.3l.6-.6c.2-.2.5-.3.8-.2l1.9.9c.4.2.4.7.1 1-.9 1-2.2 1.2-3.4.7a10 10 0 0 1-5.1-5.1c-.5-1.2-.3-2.5.7-3.4Z" fill="currentColor"/></svg></a>
+            <a href="https://www.google.com/maps/dir/?api=1&destination=SSR%20Tower%2C%20South%20Main%20Road%2C%20Kharadi%2C%20Pune%20411014" target="_blank" rel="noopener" aria-label="Directions"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12Z" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="10" r="2.6" fill="currentColor"/></svg></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer__mark" aria-hidden="true"><span>C</span><span>a</span><span>f</span><span>e</span><span class=i>l</span><span class=i>o</span><span class=i>n</span></div>
+      <div class="footer__bottom">
+        <p>© <span class="js-year"></span> Cafelon Cafe &amp; Salon</p>
+        <p>SSR Tower, Kharadi, Pune 411014</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="float" id="float">
+    <div class="float__group">
+      <div class="float__menu" id="floatWa">
+        <a href="https://wa.me/919665144661?text=Hi%20Cafelon%20Caf%C3%A9%21%20I%27d%20like%20to%20know%20more." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h13v5a6 6 0 0 1-6 6h-1a6 6 0 0 1-6-6V8Z" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M17 10h1.5a2.5 2.5 0 0 1 0 5H17" fill="none" stroke="currentColor" stroke-width="1.8"/></svg> Café</a>
+        <a href="https://wa.me/91966534461?text=Hi%20Cafelon%20Salon%21%20I%27d%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="7" r="2.6" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="6" cy="17" r="2.6" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8.2 8.4 20 17M8.2 15.6 20 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg> Salon</a>
+      </div>
+      <button class="float__btn float__wa" aria-label="Chat on WhatsApp" aria-expanded="false" aria-controls="floatWa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8a9.2 9.2 0 0 0-7.9 13.9L3 21l4.4-1.1A9.2 9.2 0 1 0 12 2.8Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8.6 7.6c.3-.3.8-.3 1 .1l.9 1.9c.1.3 0 .6-.2.8l-.6.6a6.6 6.6 0 0 0 3.3 3.3l.6-.6c.2-.2.5-.3.8-.2l1.9.9c.4.2.4.7.1 1-.9 1-2.2 1.2-3.4.7a10 10 0 0 1-5.1-5.1c-.5-1.2-.3-2.5.7-3.4Z" fill="currentColor"/></svg><span>WhatsApp</span></button>
+    </div>
+    <div class="float__group">
+      <div class="float__menu" id="floatCall">
+        <a href="tel:+919665144661"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h13v5a6 6 0 0 1-6 6h-1a6 6 0 0 1-6-6V8Z" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M17 10h1.5a2.5 2.5 0 0 1 0 5H17" fill="none" stroke="currentColor" stroke-width="1.8"/></svg> Café</a>
+        <a href="tel:+91966534461"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="7" r="2.6" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="6" cy="17" r="2.6" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8.2 8.4 20 17M8.2 15.6 20 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg> Salon</a>
+      </div>
+      <button class="float__btn float__call" aria-label="Call Cafelon" aria-expanded="false" aria-controls="floatCall"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 3.5h2.6l1.6 4.3-2 1.3a11 11 0 0 0 6.1 6.1l1.3-2 4.3 1.6v2.6a2 2 0 0 1-2.1 2A16.5 16.5 0 0 1 4.6 5.6a2 2 0 0 1 2-2.1Z" fill="currentColor"/></svg><span>Call us</span></button>
+    </div>
+  </div>
+</body>
+</html>

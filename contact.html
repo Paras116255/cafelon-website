@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact & Booking — Cafelon, Kharadi</title>
+  <meta name="description" content="Reserve a table or book a salon appointment at Cafelon, SSR Tower, Kharadi, Pune. WhatsApp or call the café and the salon." />
+  <meta property="og:title" content="Contact & Booking — Cafelon, Kharadi" />
+  <meta property="og:description" content="Reserve a table or book a salon appointment at Cafelon, SSR Tower, Kharadi, Pune. WhatsApp or call the café and the salon." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="logo.png" />
+  <meta name="theme-color" content="#0b1c14" />
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
+  <link rel="apple-touch-icon" href="icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://images.unsplash.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script defer src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script defer src="script.js"></script>
+
+</head>
+<body data-theme="oat">
+  <div class="curtain" aria-hidden="true"><img class="curtain__logo" src="logo.png" alt="" /></div>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="nav" id="nav">
+    <a href="index.html" class="nav__logo"><img src="logo-sm.png" alt="Cafelon — Cafe &amp; Salon" width="500" height="169" /></a>
+    <nav class="nav__links" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="menu.html">Café Menu</a>
+      <a href="salon.html">Salon</a>
+      <a href="about.html">About</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html" aria-current="page">Contact</a>
+    </nav>
+    <div class="nav__right">
+      <a href="contact.html#book" class="btn btn--crema nav__cta">Book</a>
+      <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="menuOverlay">Menu</button>
+    </div>
+  </header>
+
+  <div class="menu-overlay" id="menuOverlay" aria-hidden="true">
+    <ol>
+      <li><a href="index.html"><small>01</small>Home</a></li>
+      <li><a href="menu.html"><small>02</small>Café Menu</a></li>
+      <li><a href="salon.html"><small>03</small>Salon</a></li>
+      <li><a href="about.html"><small>04</small>About</a></li>
+      <li><a href="gallery.html"><small>05</small>Gallery</a></li>
+      <li><a href="contact.html" aria-current="page"><small>06</small>Contact</a></li>
+    </ol>
+    <div class="menu-overlay__foot">
+      <a href="https://wa.me/919665144661?text=Hi%20Cafelon%20Caf%C3%A9%21%20I%27d%20like%20to%20know%20more." target="_blank" rel="noopener" class="btn btn--wa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8a9.2 9.2 0 0 0-7.9 13.9L3 21l4.4-1.1A9.2 9.2 0 1 0 12 2.8Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8.6 7.6c.3-.3.8-.3 1 .1l.9 1.9c.1.3 0 .6-.2.8l-.6.6a6.6 6.6 0 0 0 3.3 3.3l.6-.6c.2-.2.5-.3.8-.2l1.9.9c.4.2.4.7.1 1-.9 1-2.2 1.2-3.4.7a10 10 0 0 1-5.1-5.1c-.5-1.2-.3-2.5.7-3.4Z" fill="currentColor"/></svg> Café</a>
+      <a href="https://wa.me/91966534461?text=Hi%20Cafelon%20Salon%21%20I%27d%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener" class="btn btn--wa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8a9.2 9.2 0 0 0-7.9 13.9L3 21l4.4-1.1A9.2 9.2 0 1 0 12 2.8Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8.6 7.6c.3-.3.8-.3 1 .1l.9 1.9c.1.3 0 .6-.2.8l-.6.6a6.6 6.6 0 0 0 3.3 3.3l.6-.6c.2-.2.5-.3.8-.2l1.9.9c.4.2.4.7.1 1-.9 1-2.2 1.2-3.4.7a10 10 0 0 1-5.1-5.1c-.5-1.2-.3-2.5.7-3.4Z" fill="currentColor"/></svg> Salon</a>
+      <a href="contact.html#book" class="btn btn--crema">Book</a>
+    </div>
+  </div>
+
+  <main id="main">
+  <section class="phero phero--short">
+    <div class="phero__media"><img src="https://images.unsplash.com/photo-1559925393-8be0ec4767c8?auto=format&fit=crop&w=2000&q=80" alt="" /></div>
+    <div class="wrap phero__content">
+      <p class="mono">(Contact &amp; booking)</p>
+      <h1 data-split>Let's get you <em>booked in</em></h1>
+      <div class="phero__row">
+        <p class="lead">Reserve a table, book the salon, or just ask us something. It all goes straight to WhatsApp.</p>
+        
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" style="padding-bottom:0">
+    <div class="wrap ccards" data-depth="children">
+      <div class="ccard"><span class="ccard__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h13v5a6 6 0 0 1-6 6h-1a6 6 0 0 1-6-6V8Z" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M17 10h1.5a2.5 2.5 0 0 1 0 5H17" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span><div><h4>Café</h4><p>+91 96651 44661</p>
+        <div class="ccard__acts"><a href="tel:+919665144661"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 3.5h2.6l1.6 4.3-2 1.3a11 11 0 0 0 6.1 6.1l1.3-2 4.3 1.6v2.6a2 2 0 0 1-2.1 2A16.5 16.5 0 0 1 4.6 5.6a2 2 0 0 1 2-2.1Z" fill="currentColor"/></svg> Call</a><a href="https://wa.me/919665144661?text=Hi%20Cafelon%20Caf%C3%A9%21%20I%27d%20like%20to%20know%20more." target="_blank" rel="noopener" class="is-wa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8a9.2 9.2 0 0 0-7.9 13.9L3 21l4.4-1.1A9.2 9.2 0 1 0 12 2.8Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8.6 7.6c.3-.3.8-.3 1 .1l.9 1.9c.1.3 0 .6-.2.8l-.6.6a6.6 6.6 0 0 0 3.3 3.3l.6-.6c.2-.2.5-.3.8-.2l1.9.9c.4.2.4.7.1 1-.9 1-2.2 1.2-3.4.7a10 10 0 0 1-5.1-5.1c-.5-1.2-.3-2.5.7-3.4Z" fill="currentColor"/></svg> WhatsApp</a></div></div></div>
+      <div class="ccard"><span class="ccard__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="7" r="2.6" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="6" cy="17" r="2.6" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8.2 8.4 20 17M8.2 15.6 20 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span><div><h4>Salon</h4><p>+91 96653 4461</p>
+        <div class="ccard__acts"><a href="tel:+91966534461"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 3.5h2.6l1.6 4.3-2 1.3a11 11 0 0 0 6.1 6.1l1.3-2 4.3 1.6v2.6a2 2 0 0 1-2.1 2A16.5 16.5 0 0 1 4.6 5.6a2 2 0 0 1 2-2.1Z" fill="currentColor"/></svg> Call</a><a href="https://wa.me/91966534461?text=Hi%20Cafelon%20Salon%21%20I%27d%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener" class="is-wa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8a9.2 9.2 0 0 0-7.9 13.9L3 21l4.4-1.1A9.2 9.2 0 1 0 12 2.8Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8.6 7.6c.3-.3.8-.3 1 .1l.9 1.9c.1.3 0 .6-.2.8l-.6.6a6.6 6.6 0 0 0 3.3 3.3l.6-.6c.2-.2.5-.3.8-.2l1.9.9c.4.2.4.7.1 1-.9 1-2.2 1.2-3.4.7a10 10 0 0 1-5.1-5.1c-.5-1.2-.3-2.5.7-3.4Z" fill="currentColor"/></svg> WhatsApp</a></div></div></div>
+      <a href="https://www.instagram.com/thecafelon/" target="_blank" rel="noopener" class="ccard" data-tilt="8"><span class="ccard__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor"/></svg></span><div><h4>Instagram</h4><p>@thecafelon</p></div></a>
+      <a href="https://www.google.com/maps/dir/?api=1&destination=SSR%20Tower%2C%20South%20Main%20Road%2C%20Kharadi%2C%20Pune%20411014" target="_blank" rel="noopener" class="ccard" data-tilt="8"><span class="ccard__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12Z" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="10" r="2.6" fill="currentColor"/></svg></span><div><h4>Visit</h4><p>SSR Tower, Kharadi, Pune</p></div></a>
+    </div>
+  </section>
+
+  <section class="sec" id="book">
+    <div class="wrap booking">
+      <div class="booking__aside">
+        <p class="mono">(Booking &amp; enquiries)</p>
+        <h2 data-split>Tell us what <em>you'd like</em></h2>
+        <p>Fill this in and it opens WhatsApp with your message already written. Table bookings go to the café; salon bookings go straight to the salon.</p>
+        <ul class="kv">
+          <li><span>Mon – Fri</span><span>8:00 – 22:00</span></li>
+          <li><span>Saturday</span><span>8:00 – 22:00</span></li>
+          <li><span>Sunday</span><span>8:00 – 22:00</span></li>
+        </ul>
+        <p class="open-status js-open-status"></p>
+        <ul class="checklist">
+          <li>Table &amp; event requests → café WhatsApp (+91 96651 44661)</li>
+          <li>Salon appointments → salon WhatsApp (+91 96653 4461)</li>
+          <li>We'll reply to confirm your booking</li>
+        </ul>
+      </div>
+
+      <form class="form" id="bookingForm" data-wa-cafe="919665144661" data-wa-salon="91966534461" novalidate data-depth>
+        <h3>Booking <em>/ enquiry</em></h3>
+        <p class="form__sub">Fields marked * are required</p>
+
+        <fieldset class="chips">
+          <legend>I'd like to…</legend>
+          <label><input type="radio" name="type" value="cafe" checked /><span>Reserve a table</span></label>
+          <label><input type="radio" name="type" value="salon" /><span>Book the salon</span></label>
+          <label><input type="radio" name="type" value="event" /><span>Plan an event</span></label>
+          <label><input type="radio" name="type" value="enquiry" /><span>Ask a question</span></label>
+        </fieldset>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="name">Full name *</label>
+            <input id="name" name="name" type="text" autocomplete="name" placeholder="Your name" required />
+          </div>
+          <div class="field">
+            <label for="phone">Phone *</label>
+            <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="Your phone number" required pattern="[\d\s\+\-\(\)]{7,}" />
+          </div>
+        </div>
+
+        <div class="field" data-show="salon">
+          <label for="service">Service *</label>
+          <select id="service" name="service" required>
+            <option value="">Choose a service</option>
+            <optgroup label="Hair cut"><option>Advanced Haircut</option><option>Basic Haircut</option><option>Hair Wash</option><option>Front Haircut</option><option>Beard Trim</option></optgroup>
+            <optgroup label="Hair spa"><option>Luxury Hair Spa</option><option>Signature Hair Spa</option><option>Classic Hair Spa</option></optgroup>
+            <optgroup label="Hair treatments"><option>Straightening</option><option>Keratin</option><option>Olaplex</option><option>Kera Smoothing</option><option>Botoplex</option></optgroup>
+            <optgroup label="Facials"><option>Bridal Facial</option><option>Radiant Facial</option><option>Vitamin C Facial</option><option>Whitening Facial</option><option>Brightening Facial</option><option>Anti-Ageing Facial</option><option>Fairness Facial</option><option>Platinum Facial</option><option>Gold Facial</option></optgroup>
+            <optgroup label="Other"><option>Body Massage &amp; Spa</option><option>Prepaid Package</option></optgroup>
+          </select>
+        </div>
+
+        <div class="field-row" data-show="cafe salon event">
+          <div class="field">
+            <label for="date">Preferred date *</label>
+            <input id="date" name="date" type="date" required />
+          </div>
+          <div class="field">
+            <label for="time">Time *</label>
+            <select id="time" name="time" required><option value="">Select</option><option>08:00</option><option>09:00</option><option>10:00</option><option>11:00</option><option>12:00</option><option>13:00</option><option>14:00</option><option>15:00</option><option>16:00</option><option>17:00</option><option>18:00</option><option>19:00</option><option>20:00</option><option>21:00</option></select>
+          </div>
+          <div class="field" data-show="cafe event">
+            <label for="guests">Guests</label>
+            <select id="guests" name="guests"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7–10</option><option>10+</option></select>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="3" placeholder="Hair length, occasion, anything we should know…"></textarea>
+        </div>
+
+        <div class="form-actions">
+          <button type="submit" class="btn btn--wa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8a9.2 9.2 0 0 0-7.9 13.9L3 21l4.4-1.1A9.2 9.2 0 1 0 12 2.8Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8.6 7.6c.3-.3.8-.3 1 .1l.9 1.9c.1.3 0 .6-.2.8l-.6.6a6.6 6.6 0 0 0 3.3 3.3l.6-.6c.2-.2.5-.3.8-.2l1.9.9c.4.2.4.7.1 1-.9 1-2.2 1.2-3.4.7a10 10 0 0 1-5.1-5.1c-.5-1.2-.3-2.5.7-3.4Z" fill="currentColor"/></svg> <span id="sendLabel">Send to café on WhatsApp</span></button>
+        </div>
+        <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <section class="sec sec--paper">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><p class="mono">(Find us)</p><h2 data-split>SSR Tower, <em>Kharadi</em></h2></div>
+        <p>Shop Nos. A6 &amp; A7, SSR Tower, South Main Road, Kharadi, Next to EON School, Pune 411014.</p>
+      </div>
+      <div data-depth><div class="map map--wide"><iframe src="https://maps.google.com/maps?q=SSR%20Tower%2C%20South%20Main%20Road%2C%20Kharadi%2C%20Pune%20411014&z=16&output=embed" title="Map showing Cafelon, Kharadi" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div></div>
+      <div class="btn-row">
+        <a href="https://www.google.com/maps/dir/?api=1&destination=SSR%20Tower%2C%20South%20Main%20Road%2C%20Kharadi%2C%20Pune%20411014" target="_blank" rel="noopener" class="btn btn--ink"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12Z" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="10" r="2.6" fill="currentColor"/></svg> Get directions</a>
+        <a href="tel:+919665144661" class="btn btn--line"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 3.5h2.6l1.6 4.3-2 1.3a11 11 0 0 0 6.1 6.1l1.3-2 4.3 1.6v2.6a2 2 0 0 1-2.1 2A16.5 16.5 0 0 1 4.6 5.6a2 2 0 0 1 2-2.1Z" fill="currentColor"/></svg> Café +91 96651 44661</a>
+        <a href="tel:+91966534461" class="btn btn--line"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 3.5h2.6l1.6 4.3-2 1.3a11 11 0 0 0 6.1 6.1l1.3-2 4.3 1.6v2.6a2 2 0 0 1-2.1 2A16.5 16.5 0 0 1 4.6 5.6a2 2 0 0 1 2-2.1Z" fill="currentColor"/></svg> Salon +91 96653 4461</a>
+      </div>
+    </div>
+  </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer__top">
+        <div class="footer__news">
+          <h3>New drinks &amp; salon updates, <em>first on Instagram</em></h3>
+          <a href="https://www.instagram.com/thecafelon/" target="_blank" rel="noopener" class="btn btn--crema"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor"/></svg> @thecafelon</a>
+        </div>
+        <div>
+          <h4>(Explore)</h4>
+          <ul class="footer__links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Café Menu</a></li>
+            <li><a href="salon.html">Salon</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>(Hours)</h4>
+          <ul class="hours">
+            <li><span>Mon – Fri</span><span>8:00 – 22:00</span></li>
+            <li><span>Saturday</span><span>8:00 – 22:00</span></li>
+            <li><span>Sunday</span><span>8:00 – 22:00</span></li>
+          </ul>
+          <p class="open-status js-open-status"></p>
+        </div>
+        <div>
+          <h4>(Visit &amp; call)</h4>
+          <ul class="footer__contact">
+            <li>Shop Nos. A6 &amp; A7, SSR Tower<br />South Main Road, Kharadi<br />Next to EON School, Pune 411014</li>
+            <li>Café · <a href="tel:+919665144661">+91 96651 44661</a></li>
+            <li>Salon · <a href="tel:+91966534461">+91 96653 4461</a></li>
+          </ul>
+          <div class="socials">
+            <a href="https://www.instagram.com/thecafelon/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor"/></svg></a>
+            <a href="https://wa.me/919665144661?text=Hi%20Cafelon%20Caf%C3%A9%21%20I%27d%20like%20to%20know%20more." target="_blank" rel="noopener" aria-label="WhatsApp the café"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8a9.2 9.2 0 0 0-7.9 13.9L3 21l4.4-1.1A9.2 9.2 0 1 0 12 2.8Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8.6 7.6c.3-.3.8-.3 1 .1l.9 1.9c.1.3 0 .6-.2.8l-.6.6a6.6 6.6 0 0 0 3.3 3.3l.6-.6c.2-.2.5-.3.8-.2l1.9.9c.4.2.4.7.1 1-.9 1-2.2 1.2-3.4.7a10 10 0 0 1-5.1-5.1c-.5-1.2-.3-2.5.7-3.4Z" fill="currentColor"/></svg></a>
+            <a href="https://www.google.com/maps/dir/?api=1&destination=SSR%20Tower%2C%20South%20Main%20Road%2C%20Kharadi%2C%20Pune%20411014" target="_blank" rel="noopener" aria-label="Directions"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12Z" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="10" r="2.6" fill="currentColor"/></svg></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer__mark" aria-hidden="true"><span>C</span><span>a</span><span>f</span><span>e</span><span class=i>l</span><span class=i>o</span><span class=i>n</span></div>
+      <div class="footer__bottom">
+        <p>© <span class="js-year"></span> Cafelon Cafe &amp; Salon</p>
+        <p>SSR Tower, Kharadi, Pune 411014</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="float" id="float">
+    <div class="float__group">
+      <div class="float__menu" id="floatWa">
+        <a href="https://wa.me/919665144661?text=Hi%20Cafelon%20Caf%C3%A9%21%20I%27d%20like%20to%20know%20more." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h13v5a6 6 0 0 1-6 6h-1a6 6 0 0 1-6-6V8Z" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M17 10h1.5a2.5 2.5 0 0 1 0 5H17" fill="none" stroke="currentColor" stroke-width="1.8"/></svg> Café</a>
+        <a href="https://wa.me/91966534461?text=Hi%20Cafelon%20Salon%21%20I%27d%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="7" r="2.6" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="6" cy="17" r="2.6" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8.2 8.4 20 17M8.2 15.6 20 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg> Salon</a>
+      </div>
+      <button class="float__btn float__wa" aria-label="Chat on WhatsApp" aria-expanded="false" aria-controls="floatWa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8a9.2 9.2 0 0 0-7.9 13.9L3 21l4.4-1.1A9.2 9.2 0 1 0 12 2.8Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8.6 7.6c.3-.3.8-.3 1 .1l.9 1.9c.1.3 0 .6-.2.8l-.6.6a6.6 6.6 0 0 0 3.3 3.3l.6-.6c.2-.2.5-.3.8-.2l1.9.9c.4.2.4.7.1 1-.9 1-2.2 1.2-3.4.7a10 10 0 0 1-5.1-5.1c-.5-1.2-.3-2.5.7-3.4Z" fill="currentColor"/></svg><span>WhatsApp</span></button>
+    </div>
+    <div class="float__group">
+      <div class="float__menu" id="floatCall">
+        <a href="tel:+919665144661"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h13v5a6 6 0 0 1-6 6h-1a6 6 0 0 1-6-6V8Z" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M17 10h1.5a2.5 2.5 0 0 1 0 5H17" fill="none" stroke="currentColor" stroke-width="1.8"/></svg> Café</a>
+        <a href="tel:+91966534461"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="7" r="2.6" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="6" cy="17" r="2.6" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8.2 8.4 20 17M8.2 15.6 20 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg> Salon</a>
+      </div>
+      <button class="float__btn float__call" aria-label="Call Cafelon" aria-expanded="false" aria-controls="floatCall"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 3.5h2.6l1.6 4.3-2 1.3a11 11 0 0 0 6.1 6.1l1.3-2 4.3 1.6v2.6a2 2 0 0 1-2.1 2A16.5 16.5 0 0 1 4.6 5.6a2 2 0 0 1 2-2.1Z" fill="currentColor"/></svg><span>Call us</span></button>
+    </div>
+  </div>
+</body>
+</html>

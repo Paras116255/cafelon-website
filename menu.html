@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Café Menu — Cafelon, Kharadi</title>
+  <meta name="description" content="The Cafelon café menu: 56 hot and iced coffees, cold brews, frappés, shakes and teas at SSR Tower, Kharadi, Pune." />
+  <meta property="og:title" content="Café Menu — Cafelon, Kharadi" />
+  <meta property="og:description" content="The Cafelon café menu: 56 hot and iced coffees, cold brews, frappés, shakes and teas at SSR Tower, Kharadi, Pune." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="logo.png" />
+  <meta name="theme-color" content="#0b1c14" />
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
+  <link rel="apple-touch-icon" href="icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://images.unsplash.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script defer src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script defer src="script.js"></script>
+
+</head>
+<body data-theme="oat">
+  <div class="curtain" aria-hidden="true"><img class="curtain__logo" src="logo.png" alt="" /></div>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="nav" id="nav">
+    <a href="index.html" class="nav__logo"><img src="logo-sm.png" alt="Cafelon — Cafe &amp; Salon" width="500" height="169" /></a>
+    <nav class="nav__links" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="menu.html" aria-current="page">Café Menu</a>
+      <a href="salon.html">Salon</a>
+      <a href="about.html">About</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="nav__right">
+      <a href="contact.html#book" class="btn btn--crema nav__cta">Book</a>
+      <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="menuOverlay">Menu</button>
+    </div>
+  </header>
+
+  <div class="menu-overlay" id="menuOverlay" aria-hidden="true">
+    <ol>
+      <li><a href="index.html"><small>01</small>Home</a></li>
+      <li><a href="menu.html" aria-current="page"><small>02</small>Café Menu</a></li>
+      <li><a href="salon.html"><small>03</small>Salon</a></li>
+      <li><a href="about.html"><small>04</small>About</a></li>
+      <li><a href="gallery.html"><small>05</small>Gallery</a></li>
+      <li><a href="contact.html"><small>06</small>Contact</a></li>
+    </ol>
+    <div class="menu-overlay__foot">
+      <a href="https://wa.me/919665144661?text=Hi%20Cafelon%20Caf%C3%A9%21%20I%27d%20like%20to%20know%20more." target="_blank" rel="noopener" class="btn btn--wa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8a9.2 9.2 0 0 0-7.9 13.9L3 21l4.4-1.1A9.2 9.2 0 1 0 12 2.8Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8.6 7.6c.3-.3.8-.3 1 .1l.9 1.9c.1.3 0 .6-.2.8l-.6.6a6.6 6.6 0 0 0 3.3 3.3l.6-.6c.2-.2.5-.3.8-.2l1.9.9c.4.2.4.7.1 1-.9 1-2.2 1.2-3.4.7a10 10 0 0 1-5.1-5.1c-.5-1.2-.3-2.5.7-3.4Z" fill="currentColor"/></svg> Café</a>
+      <a href="https://wa.me/91966534461?text=Hi%20Cafelon%20Salon%21%20I%27d%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener" class="btn btn--wa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8a9.2 9.2 0 0 0-7.9 13.9L3 21l4.4-1.1A9.2 9.2 0 1 0 12 2.8Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8.6 7.6c.3-.3.8-.3 1 .1l.9 1.9c.1.3 0 .6-.2.8l-.6.6a6.6 6.6 0 0 0 3.3 3.3l.6-.6c.2-.2.5-.3.8-.2l1.9.9c.4.2.4.7.1 1-.9 1-2.2 1.2-3.4.7a10 10 0 0 1-5.1-5.1c-.5-1.2-.3-2.5.7-3.4Z" fill="currentColor"/></svg> Salon</a>
+      <a href="contact.html#book" class="btn btn--crema">Book</a>
+    </div>
+  </div>
+
+  <main id="main">
+  <section class="phero">
+    <div class="phero__media"><img src="https://images.unsplash.com/photo-1453614512568-c4024d13c247?auto=format&fit=crop&w=2000&q=80" alt="" /></div>
+    <div class="wrap phero__content">
+      <p class="mono">(Café menu) — 56 drinks</p>
+      <h1 data-split>Hot, iced <em>&amp; slow-brewed</em></h1>
+      <div class="phero__row">
+        <p class="lead">Every drink comes in two sizes, 250 ml and 350 ml. Swap in oat, almond or soy milk any time.</p>
+        <a href="contact.html?type=cafe#book" class="btn btn--crema" data-magnetic>Reserve a table</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" data-tabgroup>
+    <div class="wrap board">
+      <div class="board__media">
+        <div class="board__card" data-tab-card><img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80&h=1125" alt="Hot Coffee" /></div>
+        <div class="board__caption mono"><span data-tab-caption>Hot Coffee</span><span>Prices in ₹ · 250 / 350 ml</span></div>
+      </div>
+      <div>
+        <div class="tabs" role="tablist" aria-label="Menu categories">
+          <button class="tab is-active" data-tab="hot" data-img="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80&h=1125" data-alt="Hot Coffee" role="tab" aria-selected="true">Hot Coffee<sup>15</sup></button>
+          <button class="tab" data-tab="iced" data-img="https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=900&q=80&h=1125" data-alt="Iced Coffee" role="tab" aria-selected="false">Iced Coffee<sup>12</sup></button>
+          <button class="tab" data-tab="brewed" data-img="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=900&q=80&h=1125" data-alt="Brewed" role="tab" aria-selected="false">Brewed<sup>09</sup></button>
+          <button class="tab" data-tab="frappe" data-img="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80&h=1125" data-alt="Frappé" role="tab" aria-selected="false">Frappé<sup>07</sup></button>
+          <button class="tab" data-tab="shakes" data-img="https://images.unsplash.com/photo-1497935586351-b67a49e012bf?auto=format&fit=crop&w=900&q=80&h=1125" data-alt="Shakes" role="tab" aria-selected="false">Shakes<sup>05</sup></button>
+          <button class="tab" data-tab="tea" data-img="https://images.unsplash.com/photo-1600093463592-8e36ae95ef56?auto=format&fit=crop&w=900&q=80&h=1125" data-alt="Tea" role="tab" aria-selected="false">Tea<sup>08</sup></button>
+        </div>
+        <div class="panel is-active" data-panel="hot" role="tabpanel">
+          <div class="item item--head"><div class="item__top"><span></span><i></i><span class="prices"><span>250 ml</span><span>350 ml</span></span></div></div>
+          <div class="item"><div class="item__top"><h4>Espresso Shot (Single / Double)</h4><i></i><span class="prices"><span>₹119</span><span>₹149</span></span></div></div>
+          <div class="item"><div class="item__top"><h4>Americano</h4><i></i><span class="prices"><span>₹179</span><span>₹209</span></span></div></div>
+          <div class="item"><div class="item__top"><h4>Hazelnut Latte</h4><i></i><span class="prices"><span>₹199</span><span>₹229</span></span></div></div>
+          <div class="item"><div class="item__top"><h4>Caramel Latte</h4><i></i><span class="prices"><span>₹199</span><span>₹229</span></span></div></div>
+          <div class="item"><div class="item__top"><h4>Irish Latte</h4><i></i><span class="prices"><span>₹199</span><span>₹229</span></span></div></div>
+          <div class="item"><div class="item__top"><h4>Vanilla Latte</h4><i></i><span class="prices"><span>₹199</span><span>₹229</span></span></div></div>
+          <div class="item"><div class="item__top"><h4>Cappuccino</h4><i></i><span class="prices"><span>₹179</span><span>₹209</span></span></div></div>
+          <div class="item"><div class="item__top"><h4>Latte</h4><i></i><span class="prices"><span>₹179</span><span>₹209</span></span></div></div>
+          <div class="item"><div class="item__top"><h4>Flat White</h4><i></i><span class="prices"><span>₹189</span><span>₹219</span></span></div></div>
+          <div class="item"><div class="item__top"><h4>Affogato</h4><i></i><span class="prices"><span>₹139</span><span class="na">—</span></span></div></div>
+          <div class="item"><div class="item__top"><h4>Caramel Macchiato</h4><i></i><span class="prices"><span>₹189</span><span>₹219</span></span></div></div>
+          <div class="item"><div class="item__top"><h4>Cortado</h4><i></i><span class="prices"><span>₹169</span><span>₹199</span></span></div></div>
+          <div class="item"><div class="item__top"><h4>Matcha Latte</h4><i></i><span class="prices"><span>₹209</span><span>₹239</span></span></div></div>
+          <div class="item"><div class="item__top"><h4>Mocha</h4><i></i><span class="prices"><span>₹189</span><span>₹219</span></span></div></div>
+          <div class="item"><div class="item__top"><h4>Hot Chocolate</h4><i></i><span class="prices"><span>₹199</span><span>₹229</span></span></div></div>
+        </div>
+        <div class="panel" data-panel="iced" role="tabpanel">
+          <div class="item item--head"><div class="item__top"><span></span><i></i><span class="prices"><span>250 ml</span><span>350 ml</span></span></div></div>
+          <div class="item"><div class="item__top"><h4>Iced Americano</h4><i></i><span class="prices"><span>₹179</span><span>₹209</span></span></div></div>
+          <div class="item"><div class="item__top"><h4>Iced Latte</h4><i></i><span class="prices"><span>₹179</span><span>₹209</span></span></div></div>
+          <div class="item"><div class="item__top"><h4>Iced Hazelnut Latte</h4><i></i><span class="prices"><span>₹199</span><span>₹229</span></span></div></div>
+          <div class="item"><div class="item__top"><h4>Iced Caramel Latte</h4><i></i><span class="prices"><span>₹199</span><span>₹229</span></span></div></div>
+          <div class="item"><div class="item__top"><h4>Iced Irish Latte</h4><i></i><span class="prices"><span>₹199</span><span>₹229</span></span></div></div>
+          <div class="item"><div class="item__top"><h4>Iced Vanilla Latte</h4><i></i><span class="prices"><span>₹199</span><span>₹229</span></span></div></div>
+          <div class="item"><div class="item__top"><h4>Iced Cappuccino</h4><i></i><span class="prices"><span>₹179</span><span>₹209</span></span></div></div>
+          <div class="item"><div class="item__top"><h4>Iced Mocha</h4><i></i><span class="prices"><span>₹189</span><span>₹219</span></span></div></div>
+          <div class="item"><div class="item__top"><h4>Vietnamese Cold Coffee</h4><i></i><span class="prices"><span>₹189</span><span>₹219</span></span></div></div>
+          <div class="item"><div class="item__top"><h4>Espresso Matcha Fusion</h4><i></i><span class="prices"><span>₹219</span><span>₹249</span></span></div></div>
+          <div class="item"><div class="item__top"><h4>Matcha Cold Foam Latte</h4><i></i><span class="prices"><span>₹209</span><span>₹239</span></span></div></div>
+          <div class="item"><div class="item__top"><h4>Ube Honey Latte</h4><i></i><span class="prices"><span>₹219</span><span>₹249</span></span></div></div>
+        </div>
+        <div class="panel" data-panel="brewed" role="tabpanel">
+          <div class="item item--head"><div class="item__top"><span></span><i></i><span class="prices"><span>250 ml</span><span>350 ml</span></span></div></div>
+          <div class="item"><div class="item__top"><h4>Cold Brew</h4><i></i><span class="prices"><span>₹199</span><span>₹229</span></span></div></div>
+          <div class="item"><div class="item__top"><h4>Ginger Cold Brew</h4><i></i><span class="prices"><span>₹219</span><span>₹249</span></span></div></div>
+          <div class="item"><div class="item__top"><h4>Vanilla Cream Cold Brew</h4><i></i><span class="prices"><span>₹219</span><span>₹249</span></span></div></div>
+          <div class="item"><div class="item__top"><h4>Tonic Cold Brew</h4><i></i><span class="prices"><span>₹219</span><span>₹249</span></span></div></div>
+          <div class="item"><div class="item__top"><h4>Pour Over</h4><i></i><span class="prices"><span class="na">—</span><span>₹299</span></span></div></div>
+          <div class="item"><div class="item__top"><h4>French Press</h4><i></i><span class="prices"><span class="na">—</span><span>₹299</span></span></div></div>
+          <div class="item"><div class="item__top"><h4>Cold Orange Brew</h4><i></i><span class="prices"><span>₹219</span><span>₹249</span></span></div></div>
+          <div class="item"><div class="item__top"><h4>Cranberry 2.0</h4><i></i><span class="prices"><span>₹219</span><span>₹249</span></span></div></div>
+          <div class="item"><div class="item__top"><h4>Litchi Espresso Fizz</h4><i></i><span class="prices"><span>₹219</span><span>₹249</span></span></div></div>
+        </div>
+        <div class="panel" data-panel="frappe" role="tabpanel">
+          <div class="item item--head"><div class="item__top"><span></span><i></i><span class="prices"><span>250 ml</span><span>350 ml</span></span></div></div>
+          <div class="item"><div class="item__top"><h4>Cold Coffee Frappé</h4><i></i><span class="prices"><span>₹189</span><span>₹219</span></span></div></div>
+          <div class="item"><div class="item__top"><h4>Hazelnut Frappé</h4><i></i><span class="prices"><span>₹209</span><span>₹239</span></span></div></div>
+          <div class="item"><div class="item__top"><h4>Caramel Frappé</h4><i></i><span class="prices"><span>₹209</span><span>₹239</span></span></div></div>
+          <div class="item"><div class="item__top"><h4>Irish Frappé</h4><i></i><span class="prices"><span>₹209</span><span>₹239</span></span></div></div>
+          <div class="item"><div class="item__top"><h4>Tiramisu Creamy Frappé</h4><i></i><span class="prices"><span>₹209</span><span>₹239</span></span></div></div>
+          <div class="item"><div class="item__top"><h4>Mocha Frappé</h4><i></i><span class="prices"><span>₹209</span><span>₹239</span></span></div></div>
+          <div class="item"><div class="item__top"><h4>Java Chips Frappé</h4><i></i><span class="prices"><span>₹219</span><span>₹249</span></span></div></div>
+        </div>
+        <div class="panel" data-panel="shakes" role="tabpanel">
+          <div class="item item--head"><div class="item__top"><span></span><i></i><span class="prices"><span>250 ml</span><span>350 ml</span></span></div></div>
+          <div class="item"><div class="item__top"><h4>Biscoff Cookies Shake</h4><i></i><span class="prices"><span>₹219</span><span>₹249</span></span></div></div>
+          <div class="item"><div class="item__top"><h4>Salted Caramel Shake</h4><i></i><span class="prices"><span>₹219</span><span>₹249</span></span></div></div>
+          <div class="item"><div class="item__top"><h4>Mixberry Shake</h4><i></i><span class="prices"><span>₹229</span><span>₹259</span></span></div></div>
+          <div class="item"><div class="item__top"><h4>Cookies &amp; Cream Shake</h4><i></i><span class="prices"><span>₹229</span><span>₹259</span></span></div></div>
+          <div class="item"><div class="item__top"><h4>Protein Shake</h4><i></i><span class="prices"><span>₹229</span><span>₹259</span></span></div></div>
+        </div>
+        <div class="panel" data-panel="tea" role="tabpanel">
+          <div class="item item--head"><div class="item__top"><span></span><i></i><span class="prices"><span>250 ml</span><span>350 ml</span></span></div></div>
+          <div class="item"><div class="item__top"><h4>Green Honey Tea</h4><i></i><span class="prices"><span class="na">—</span><span>₹129</span></span></div></div>
+          <div class="item"><div class="item__top"><h4>Spiced Chai Latte</h4><i></i><span class="prices"><span class="na">—</span><span>₹149</span></span></div></div>
+          <div class="item"><div class="item__top"><h4>Blue Pea Tea</h4><i></i><span class="prices"><span class="na">—</span><span>₹149</span></span></div></div>
+          <div class="item"><div class="item__top"><h4>Hibiscus Tea</h4><i></i><span class="prices"><span class="na">—</span><span>₹149</span></span></div></div>
+          <div class="item"><div class="item__top"><h4>Yuzu Lemon Iced Tea</h4><i></i><span class="prices"><span>₹179</span><span>₹199</span></span></div></div>
+          <div class="item"><div class="item__top"><h4>Rose Petal Iced Tea</h4><i></i><span class="prices"><span>₹179</span><span>₹199</span></span></div></div>
+          <div class="item"><div class="item__top"><h4>Mint Mojito Iced Tea</h4><i></i><span class="prices"><span>₹179</span><span>₹199</span></span></div></div>
+          <div class="item"><div class="item__top"><h4>Peach Barrel Iced Tea</h4><i></i><span class="prices"><span>₹179</span><span>₹199</span></span></div></div>
+        </div>
+        <div class="addons">
+          <h4>Add-ons</h4>
+          <ul><li><span>Almond milk</span><b>₹50</b></li><li><span>Oat milk</span><b>₹50</b></li><li><span>Soy milk</span><b>₹50</b></li><li><span>Syrups</span><b>₹40</b></li><li><span>Ice cream</span><b>₹40</b></li><li><span>Espresso shot</span><b>₹30</b></li></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+  </main>
+
+  <section class="cta">
+    <div class="wrap cta__inner">
+      <div>
+        <h2 data-split>Pull up <em>a chair</em></h2>
+        <p>Reserve a table on WhatsApp, or just walk in. We're at SSR Tower, Kharadi.</p>
+      </div>
+      <div class="cta__btns">
+        <a href="contact.html?type=cafe#book" class="btn btn--ink" data-magnetic>Reserve a table</a>
+        <a href="https://wa.me/919665144661?text=Hi%20Cafelon%20Caf%C3%A9%21%20I%27d%20like%20to%20know%20more." class="btn btn--line" target="_blank" rel="noopener">WhatsApp the café</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer__top">
+        <div class="footer__news">
+          <h3>New drinks &amp; salon updates, <em>first on Instagram</em></h3>
+          <a href="https://www.instagram.com/thecafelon/" target="_blank" rel="noopener" class="btn btn--crema"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor"/></svg> @thecafelon</a>
+        </div>
+        <div>
+          <h4>(Explore)</h4>
+          <ul class="footer__links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Café Menu</a></li>
+            <li><a href="salon.html">Salon</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>(Hours)</h4>
+          <ul class="hours">
+            <li><span>Mon – Fri</span><span>8:00 – 22:00</span></li>
+            <li><span>Saturday</span><span>8:00 – 22:00</span></li>
+            <li><span>Sunday</span><span>8:00 – 22:00</span></li>
+          </ul>
+          <p class="open-status js-open-status"></p>
+        </div>
+        <div>
+          <h4>(Visit &amp; call)</h4>
+          <ul class="footer__contact">
+            <li>Shop Nos. A6 &amp; A7, SSR Tower<br />South Main Road, Kharadi<br />Next to EON School, Pune 411014</li>
+            <li>Café · <a href="tel:+919665144661">+91 96651 44661</a></li>
+            <li>Salon · <a href="tel:+91966534461">+91 96653 4461</a></li>
+          </ul>
+          <div class="socials">
+            <a href="https://www.instagram.com/thecafelon/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor"/></svg></a>
+            <a href="https://wa.me/919665144661?text=Hi%20Cafelon%20Caf%C3%A9%21%20I%27d%20like%20to%20know%20more." target="_blank" rel="noopener" aria-label="WhatsApp the café"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8a9.2 9.2 0 0 0-7.9 13.9L3 21l4.4-1.1A9.2 9.2 0 1 0 12 2.8Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8.6 7.6c.3-.3.8-.3 1 .1l.9 1.9c.1.3 0 .6-.2.8l-.6.6a6.6 6.6 0 0 0 3.3 3.3l.6-.6c.2-.2.5-.3.8-.2l1.9.9c.4.2.4.7.1 1-.9 1-2.2 1.2-3.4.7a10 10 0 0 1-5.1-5.1c-.5-1.2-.3-2.5.7-3.4Z" fill="currentColor"/></svg></a>
+            <a href="https://www.google.com/maps/dir/?api=1&destination=SSR%20Tower%2C%20South%20Main%20Road%2C%20Kharadi%2C%20Pune%20411014" target="_blank" rel="noopener" aria-label="Directions"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12Z" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="10" r="2.6" fill="currentColor"/></svg></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer__mark" aria-hidden="true"><span>C</span><span>a</span><span>f</span><span>e</span><span class=i>l</span><span class=i>o</span><span class=i>n</span></div>
+      <div class="footer__bottom">
+        <p>© <span class="js-year"></span> Cafelon Cafe &amp; Salon</p>
+        <p>SSR Tower, Kharadi, Pune 411014</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="float" id="float">
+    <div class="float__group">
+      <div class="float__menu" id="floatWa">
+        <a href="https://wa.me/919665144661?text=Hi%20Cafelon%20Caf%C3%A9%21%20I%27d%20like%20to%20know%20more." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h13v5a6 6 0 0 1-6 6h-1a6 6 0 0 1-6-6V8Z" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M17 10h1.5a2.5 2.5 0 0 1 0 5H17" fill="none" stroke="currentColor" stroke-width="1.8"/></svg> Café</a>
+        <a href="https://wa.me/91966534461?text=Hi%20Cafelon%20Salon%21%20I%27d%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="7" r="2.6" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="6" cy="17" r="2.6" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8.2 8.4 20 17M8.2 15.6 20 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg> Salon</a>
+      </div>
+      <button class="float__btn float__wa" aria-label="Chat on WhatsApp" aria-expanded="false" aria-controls="floatWa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8a9.2 9.2 0 0 0-7.9 13.9L3 21l4.4-1.1A9.2 9.2 0 1 0 12 2.8Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8.6 7.6c.3-.3.8-.3 1 .1l.9 1.9c.1.3 0 .6-.2.8l-.6.6a6.6 6.6 0 0 0 3.3 3.3l.6-.6c.2-.2.5-.3.8-.2l1.9.9c.4.2.4.7.1 1-.9 1-2.2 1.2-3.4.7a10 10 0 0 1-5.1-5.1c-.5-1.2-.3-2.5.7-3.4Z" fill="currentColor"/></svg><span>WhatsApp</span></button>
+    </div>
+    <div class="float__group">
+      <div class="float__menu" id="floatCall">
+        <a href="tel:+919665144661"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h13v5a6 6 0 0 1-6 6h-1a6 6 0 0 1-6-6V8Z" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M17 10h1.5a2.5 2.5 0 0 1 0 5H17" fill="none" stroke="currentColor" stroke-width="1.8"/></svg> Café</a>
+        <a href="tel:+91966534461"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="7" r="2.6" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="6" cy="17" r="2.6" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8.2 8.4 20 17M8.2 15.6 20 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg> Salon</a>
+      </div>
+      <button class="float__btn float__call" aria-label="Call Cafelon" aria-expanded="false" aria-controls="floatCall"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 3.5h2.6l1.6 4.3-2 1.3a11 11 0 0 0 6.1 6.1l1.3-2 4.3 1.6v2.6a2 2 0 0 1-2.1 2A16.5 16.5 0 0 1 4.6 5.6a2 2 0 0 1 2-2.1Z" fill="currentColor"/></svg><span>Call us</span></button>
+    </div>
+  </div>
+</body>
+</html>
