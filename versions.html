@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cafelon — Site versions</title>
+<link rel="icon" href="v3/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap" rel="stylesheet">
+<style>
+  :root{--paper:#F5F0E3;--green:#0F3B2A;--yellow:#F2C230;--sage:#B9C9A0}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--green);font:400 17px/1.5 "Archivo",system-ui,sans-serif;padding:clamp(24px,6vw,80px) 16px}
+  main{max-width:980px;margin:0 auto}
+  h1{font:900 clamp(56px,10vw,140px)/.85 "Archivo";font-stretch:62%;text-transform:uppercase;margin:0 0 12px}
+  p.lede{margin:0 0 40px;max-width:52ch}
+  ol{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+  a.v{display:grid;grid-template-columns:auto 1fr auto;gap:20px;align-items:center;padding:22px 24px;border-radius:22px;background:#fff8e8;text-decoration:none;color:inherit;border:2px solid transparent;transition:border-color .2s,transform .3s}
+  a.v:hover,a.v:focus-visible{border-color:var(--green);transform:translateY(-2px)}
+  .tag{font:900 22px/1 "Archivo";font-stretch:62%;text-transform:uppercase;background:var(--yellow);padding:8px 12px;border-radius:8px}
+  .cur .tag{background:var(--green);color:var(--yellow)}
+  .t{font:900 clamp(24px,3vw,36px)/1 "Archivo";font-stretch:62%;text-transform:uppercase}
+  .d{display:block;font-size:15px;opacity:.75;margin-top:4px}
+  .go{font-weight:800}
+  .note{margin-top:28px;font-size:14px;opacity:.7}
+</style>
+</head>
+<body>
+<main>
+  <h1>Site versions</h1>
+  <p class="lede">Every version of the Cafelon website, newest first. Each opens as its own site.</p>
+  <ol>
+    <li class="cur"><a class="v" href="v3/index.html"><span class="tag">v3</span><span><span class="t">Multi-page (current)</span><span class="d">Short home, separate Café, Salon and Visit pages. Green &amp; yellow, anatomy builder, henrietta-style menu, illustration strip.</span></span><span class="go">Open</span></a></li>
+    <li><a class="v" href="versions/v3-4/index.html"><span class="tag">v3.4</span><span><span class="t">Anatomy builder + shelves</span><span class="d">Café page with the anatomy cup builder and the drink shelves; home with Pick your pair.</span></span><span class="go">Open</span></a></li>
+    <li><a class="v" href="versions/v3-3/index.html"><span class="tag">v3.3</span><span><span class="t">Card split + clock</span><span class="d">v3 with the yellow/green card split, morphing loader and the 8am–10pm clock section.</span></span><span class="go">Open</span></a></li>
+    <li><a class="v" href="versions/v3-2/index.html"><span class="tag">v3.2</span><span><span class="t">First wave split</span><span class="d">v3 with the first café | salon wave split (outlined salon word, roomier layout) and the arch loader.</span></span><span class="go">Open</span></a></li>
+    <li><a class="v" href="versions/v3-1/index.html"><span class="tag">v3.1</span><span><span class="t">Multi-page, bento doors</span><span class="d">v3 before the café | salon split: two side-by-side bento doors with corner text and falling line art.</span></span><span class="go">Open</span></a></li>
+    <li><a class="v" href="v2/index.html"><span class="tag">v2</span><span><span class="t">One long page</span><span class="d">Approved landing (type rows, bean &amp; scissors) and idea section; everything else on one long page with AI product photos.</span></span><span class="go">Open</span></a></li>
+    <li><a class="v" href="versions/v2-draft-1/index.html"><span class="tag">v2.0</span><span><span class="t">First redesign draft</span><span class="d">Illustrated doors and drawn coffee-builder glass (the "too cartoon" version).</span></span><span class="go">Open</span></a></li>
+    <li><a class="v" href="index.html"><span class="tag">v1</span><span><span class="t">Original site</span><span class="d">The site as it was before the redesign, with its menu, salon, about, gallery and contact pages.</span></span><span class="go">Open</span></a></li>
+  </ol>
+  <p class="note">The in-between v2 iterations (photo doors, mirror hero, gradient hero) were edited in place and not saved separately.</p>
+</main>
+</body>
+</html>
