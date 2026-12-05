@@ -1,6 +1,6 @@
-# Design — Cafélon v3
+# Design — Cafélon
 
-Source of truth: `v3/site.css` (tokens on `:root`) and `v3/site.js`. This file records the decisions behind them.
+Source of truth: `site.css` (tokens on `:root`) and `site.js`. This file records the decisions behind them.
 
 ## World
 
